@@ -1,0 +1,52 @@
+{
+    "version": 1,
+    "economyType": 0,
+    "commandSettings": {
+        "mainCommand": "easychest",
+        "shopCommand": "shop",
+        "recycleCommand": "recycle"
+    },
+    "chestCosts": {
+        "shopCost": 100.0,
+        "recycleCost": 100.0
+    },
+    "chestLimits": {
+        "maxShops": 5,
+        "maxRecycleShops": 3
+    },
+    "taxSettings": {
+        "shopTaxRate": 0.05,
+        "recycleTaxRate": 0.02
+    },
+    "interactionSettings": {
+        "manageToolItem": "minecraft:stick",
+        "requireSneakingForManage": false,
+        "debounceIntervalMs": 500
+    },
+    "teleportSettings": {
+        "enableChestTeleport": true,
+        "teleportCost": 50.0,
+        "teleportCooldownSec": 60
+    },
+    "formSettings": {
+        "publicItemsPerPage": 10
+    },
+    "shopNameRestrictions": {
+        "maxLength": 32,
+        "blockedKeywords": ["官方", "管理", "admin"]
+    },
+    "tradeRestrictionSettings": {
+        "blockedShopItems": ["minecraft:command_block", "minecraft:barrier"],
+        "blockedRecycleItems": ["minecraft:bedrock"]
+    },
+    "tradeRecordCleanupSettings": {
+        "maxTotalRecords": 5000,
+        "maxRecordAgeDays": 30
+    },
+    "floatingTextSettings": {
+        "enableShopLabel": true,
+        "enableRecycleLabel": true
+    },
+    "databasePath": "plugins/EasyChest/data/chests.db",
+    "language": "zh_CN"
+}

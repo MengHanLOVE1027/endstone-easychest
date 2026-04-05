@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-easychest"
+version = "0.1.0"
+authors = [
+    { name = "MengHanLOVE", email = "2193438288@qq.com" },
+]
+description = "一个基于 EndStone 的箱子交易插件 / A chest trading plugin based on EndStone."
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+keywords = ["endstone", "plugins", "chest", "trading", "shop"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/MengHanLOVE1027/endstone-easychest"
+
+[project.entry-points."endstone"]
+easychest = "endstone_easychest:EasyChestPlugin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_easychest"]

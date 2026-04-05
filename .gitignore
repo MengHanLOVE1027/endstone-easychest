@@ -1,0 +1,6 @@
+.idea
+.vscode
+dist
+build
+endstone_easychest.egg-info
+*.spec
